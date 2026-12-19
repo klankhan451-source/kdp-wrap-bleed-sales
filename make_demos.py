@@ -130,4 +130,4 @@ for fn,a,b,c,col,url in THUMBS:
  d.text((85,418),c,font=F(44),fill=(20,20,40))
  d.text((55,580),'Affiliate Launch Lab',font=F(40),fill=(255,255,255))
  im.save(fn,quality=90);print('THUMB',fn)
-print('ALL DONE')
+im=grad((40,10,90),(160,20,45)).resize((2048,1152)); d=ImageDraw.Draw(im); d.text((1024,500),'AFFILIATE LAUNCH LAB',font=F(118),fill=(255,255,255),anchor='mm'); d.text((1024,640),'KDP TOOLS | PINTEREST AFFILIATE | PRINTABLE DEMOS',font=F(52),fill=(255,209,102),anchor='mm'); im.save('channel-banner.jpg',quality=92); print('ALL DONE')
