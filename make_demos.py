@@ -46,7 +46,7 @@ VIDEOS=[
  ('What you get',['The full studio in your browser','All 60 styles, all cover types','Free updates for this version'],'So what do you get as a buyer? The full studio, running in your browser on any computer, with all sixty styles for every cover type, the exact spine calculator, the Amazon size preview, and PDF, PNG and JPG downloads. Free updates for this version are included.',9),
  ('The benefits',['Minutes, not hours','No Canva or Photoshop needed','Exact KDP specs, every time'],'The benefits are simple. A cover in minutes, not hours. No Canva, no Photoshop, and no hiring a designer for every title. The size, spine, bleed and barcode space are calculated for you every time, so you avoid the most common KDP cover rejection reasons.',0),
  ('Who is it for?',['Activity, coloring + puzzle books','Log books, journals, workbooks','New and experienced publishers'],'Who is it for? Low content and medium content publishers making activity books, coloring books, puzzle books, log books, journals and workbooks. It works for beginners publishing a first book, and for experienced publishers who release many titles and need covers fast, at a consistent quality.',3),
- ('Price + guarantee',['One-time $17 launch price','Regular price $37','7-day money-back guarantee'],'The launch price is a one time seventeen dollars, instead of the regular thirty seven, through WarriorPlus with instant access. It is covered by a seven day money back guarantee: if it is not for you, email within seven days for a full refund. One license covers your own books.',1),
+ ('Price + guarantee',['One-time $17 launch price','Regular price $37','14-day money-back guarantee'],'The launch price is a one time seventeen dollars, instead of the regular thirty seven, through WarriorPlus with instant access. It is covered by a fourteen day money back guarantee: if it is not for you, email within fourteen days for a full refund. One license covers your own books.',1),
  ('Support + next step',['Email: klankhan451@gmail.com','Include your WarriorPlus sale ID','Link in the description'],'Support is by email at klankhan451 at gmail dot com. Include your WarriorPlus sale ID and a screenshot if something looks wrong, and you will get help. The link is in the description and the pinned comment. Thanks for watching Affiliate Launch Lab. Subscribe for more honest tool demos.',2)]),
  dict(name='pinterest-affiliate-cash-machine-demo',voice='en-US-GuyNeural',title='Pinterest Affiliate Cash Machine',url='klankhan451-source.github.io/pinterest-affiliate-cash-machine-sales',c1=(70,8,20),c2=(160,20,45),accent=(255,220,120),imgs=[],scenes=[
  ('A 90-day Pinterest plan, done for you',['One niche, one offer','Daily Pin + Reel + Idea plan','No face, no paid tools'],'Welcome to Affiliate Launch Lab. In this five minute, no face demo, I will show you Pinterest Affiliate Cash Machine: what the landing page promises, how the tool works step by step, exactly what you get, the benefits, and how support works. This is a ninety day plan studio for affiliate marketing on Pinterest.',None),
@@ -101,7 +101,7 @@ async def tts(text,voice,path):
 def dur(p):
  r=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True)
  return float(r.stdout.strip())
-for v in VIDEOS:
+import sys; for v in [x for x in VIDEOS if len(sys.argv)<2 or sys.argv[1] in x['name']]:
  os.makedirs(v['name'],exist_ok=True)
  imgs=[fetch(u) for u in v['imgs']]
  parts=[]
