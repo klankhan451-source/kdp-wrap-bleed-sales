@@ -2,8 +2,8 @@ import os, subprocess, asyncio, textwrap, io, requests
 from PIL import Image, ImageDraw, ImageFont
 import edge_tts
 W,H=1280,720
-FB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-FR='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+import glob; _b=glob.glob('/usr/**/DejaVuSans-Bold.ttf',recursive=True); FB=_b[0] if _b else 'DejaVuSans-Bold.ttf'
+_r=glob.glob('/usr/**/DejaVuSans.ttf',recursive=True); FR=_r[0] if _r else FB
 def F(s,b=True):
  return ImageFont.truetype(FB if b else FR,s)
 def wrap(d,t,f,mw):
