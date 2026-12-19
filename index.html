@@ -50,7 +50,7 @@
   .sticky .p { color:#fff; font-weight:900; font-size:19px; }
   .sticky a { background:#16a34a; color:#fff; font-weight:800; padding:11px 22px; border-radius:8px; text-decoration:none; }
   @media (max-width:640px){ .sticky{display:flex;} body{padding-bottom:64px;} }
-img{max-width:100%;height:auto;} body{overflow-x:hidden;} @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr);}} @media (max-width:480px){h1{font-size:25px;} .sub{font-size:16px;} .wrap{padding:0 14px 50px;} .gallery{gap:10px;} .price .now{font-size:40px;}} </style>
+img{max-width:100%;height:auto;} body{overflow-x:hidden;} @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr);}} @media (max-width:480px){h1{font-size:25px;} .sub{font-size:16px;} .wrap{padding:0 14px 50px;} .gallery{gap:10px;} .price .now{font-size:40px;}} body{background:radial-gradient(900px 500px at 50% -80px,#7c3aed55,transparent),radial-gradient(700px 420px at 90% 30%,#db277733,transparent),#0f172a;} h1{font-size:42px;letter-spacing:-.5px;} h2{font-size:28px;} h2:after{content:"";display:block;width:72px;height:4px;border-radius:4px;background:linear-gradient(90deg,#f59e0b,#ec4899);margin:10px auto 0;} .showcase{display:flex;gap:18px;justify-content:center;align-items:flex-end;margin:30px 0 10px;} .showcase img{width:31%;max-width:255px;border-radius:14px;box-shadow:0 24px 50px rgba(0,0,0,.55);transform:rotate(-3deg);} .showcase img:nth-child(2){transform:translateY(-14px) scale(1.05);} .showcase img:nth-child(3){transform:rotate(3deg);} .card{background:linear-gradient(160deg,#1e293b,#141f33);border-color:#3b4a63;border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .2s;} .card:hover{transform:translateY(-4px);} .gallery figure{background:#141f33;border:1px solid #334155;border-radius:16px;padding:10px;transition:transform .2s;} .gallery figure:hover{transform:translateY(-6px) rotate(-.5deg);} .gallery img{aspect-ratio:2/3;object-fit:cover;border-radius:10px;} .steps li{border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.3);} .price{box-shadow:0 24px 50px rgba(0,0,0,.45);border:1px solid rgba(245,158,11,.45);} @media(max-width:640px){h1{font-size:30px;} .showcase{gap:8px;} .showcase img{width:32%;}} </style>
 </head>
 <body>
 <header>
@@ -58,7 +58,7 @@ img{max-width:100%;height:auto;} body{overflow-x:hidden;} @media (max-width:900p
   <p class="sub">Pick one of 60 professionally designed cover styles for <b>all KDP cover types — paperback, hardcover and Kindle ebook</b> — type your title, and download a cover at the <b>exact KDP size, 300 DPI</b> — spine width calculated for you, bleed and barcode space included.</p>
 </header>
 <div class="wrap">
-  <img class="hero" src="cover-sample.png" alt="Sample wrap cover made with KDP Wrap & Bleed Studio">
+  <div class="showcase"><img src="covers/sudoku.svg" alt="Large Print Sudoku cover"><img src="covers/coloring.svg" alt="Calm Coloring cover"><img src="covers/kids.svg" alt="Dot to Dot Kids cover"></div><p style="text-align:center;color:#94a3b8;font-size:14px;">New professional category covers — Sudoku, Coloring, Kids, Workbooks, Puzzles &amp; more</p>
   <div style="text-align:center;"><a href="https://warriorplus.com/o2/buy/wy0g5b/bclr14/jt1ds0"><img src="https://warriorplus.com/o2/btn/fn100011001/wy0g5b/bclr14/483198"></a><div class="wplus_spdisclaimer"></div></div>
 
   <h2 style="text-align:center;">▶ Watch it make a cover — 2 minutes</h2>
@@ -73,7 +73,7 @@ img{max-width:100%;height:auto;} body{overflow-x:hidden;} @media (max-width:900p
 
   <div class="grid">
     <div class="card"><h3>📐 Exact spine calculator</h3><p>Paperback or hardcover: page count + paper type in — exact spine, full cover size in inches, mm and pixels out. Verified against KDP's published specs, including the 80-page spine-text rule.</p></div>
-    <div class="card"><h3>⭐ 60 cover styles buyers love</h3><p>Bold Big Title for seniors' puzzles, Kids Fun Pop, Jewel Dark for coloring books, Mystery Case File, Christmas Gift and dozens more — 60 styles for every cover type, the looks that fill Amazon's bestseller lists, built in.</p></div>
+    <div class="card"><h3>⭐ 60 cover styles buyers love</h3><p>Large Print Sudoku for seniors' puzzles, Kids Fun Pop, Jewel Dark for coloring books, Mystery Case File, Christmas Sudoku and dozens more — 60 styles for every cover type, the looks that fill Amazon's bestseller lists, built in.</p></div>
     <div class="card"><h3>🎨 Every color, by name</h3><p>19 named cover colors plus pick-any-color controls — for the cover AND the lettering separately. One click changes the whole look.</p></div>
     <div class="card"><h3>✍️ Letter styles &amp; badges</h3><p>Giant bold, elegant serif, sticker outline, golden, typewriter… plus the selling words buyers look for: a top ribbon and a starburst badge ("200+ PUZZLES", "AGES 4–7").</p></div>
     <div class="card"><h3>🔎 Amazon size check</h3><p>A tiny live preview shows your front cover at search-result size, so you can be sure the title reads clearly before you publish.</p></div>
@@ -83,16 +83,16 @@ img{max-width:100%;height:auto;} body{overflow-x:hidden;} @media (max-width:900p
   <div class="card" style="margin-top:14px;text-align:center;"><h3>📚 All KDP cover types</h3><p><b>Paperback</b> full wrap &nbsp;·&nbsp; <b>Hardcover</b> full wrap &nbsp;·&nbsp; <b>Kindle ebook</b> front cover — one studio for every cover type you publish, each at its exact KDP size.</p></div><h2>Real covers this tool makes — pick your style</h2>
   <p style="text-align:center;">Every cover below was generated by KDP Wrap &amp; Bleed Studio itself. Each of the 60 styles takes your own title, colors, words and picture — for paperback, hardcover or Kindle ebook.</p>
   <div class="gallery">
-    <figure><img src="style-boldbig.jpg" alt="Bold Big Title cover"><figcaption>⭐ Bold Big Title — “Large Print Sudoku”</figcaption></figure>
-    <figure><img src="style-premium.jpg" alt="Premium Elegant cover"><figcaption>Premium Elegant — “The Big Book of Word Games”</figcaption></figure>
-    <figure><img src="style-retro.jpg" alt="Nostalgic Retro cover"><figcaption>Nostalgic Retro — “1960s Word Search”</figcaption></figure>
-    <figure><img src="style-rainbow.jpg" alt="Rainbow Learning cover"><figcaption>Rainbow Learning — “Cursive Writing Workbook”</figcaption></figure>
-    <figure><img src="style-kidspop.jpg" alt="Kids Fun Pop cover"><figcaption>Kids Fun Pop — “Dot to Dot Fun”</figcaption></figure>
-    <figure><img src="style-modernedu.jpg" alt="Modern School cover"><figcaption>Modern School — “Math Workbook Grade 2”</figcaption></figure>
-    <figure><img src="style-cozy.jpg" alt="Cozy Coloring cover"><figcaption>Cozy Coloring — “Calm Coloring Book”</figcaption></figure>
-    <figure><img src="style-jewel.jpg" alt="Jewel Dark cover"><figcaption>Jewel Dark — “Mandala Coloring Book”</figcaption></figure>
-    <figure><img src="style-mystery.jpg" alt="Mystery Case File cover"><figcaption>Mystery Case File — “Detective Puzzle Files”</figcaption></figure>
-    <figure><img src="style-christmas.jpg" alt="Christmas Gift cover"><figcaption>Christmas Gift — “Christmas Sudoku”</figcaption></figure>
+    <figure><img src="covers/sudoku.svg" alt="Large Print Sudoku cover"><figcaption>⭐ Large Print Sudoku — “Large Print Sudoku”</figcaption></figure>
+    <figure><img src="covers/premium.svg" alt="Premium Elegant cover"><figcaption>Premium Elegant — “The Big Book of Word Games”</figcaption></figure>
+    <figure><img src="covers/word-search.svg" alt="Nostalgic Retro Word Search cover"><figcaption>Nostalgic Retro Word Search — “1960s Word Search”</figcaption></figure>
+    <figure><img src="covers/cursive.svg" alt="Rainbow Learning cover"><figcaption>Rainbow Learning — “Cursive Writing Workbook”</figcaption></figure>
+    <figure><img src="covers/kids.svg" alt="Kids Fun Pop cover"><figcaption>Kids Fun Pop — “Dot to Dot Fun”</figcaption></figure>
+    <figure><img src="covers/math.svg" alt="Modern School cover"><figcaption>Modern School — “Math Workbook Grade 2”</figcaption></figure>
+    <figure><img src="covers/coloring.svg" alt="Cozy Coloring cover"><figcaption>Cozy Coloring — “Calm Coloring Book”</figcaption></figure>
+    <figure><img src="covers/mandala.svg" alt="Jewel Dark cover"><figcaption>Jewel Dark — “Mandala Coloring Book”</figcaption></figure>
+    <figure><img src="covers/mystery.svg" alt="Mystery Case File cover"><figcaption>Mystery Case File — “Detective Puzzle Files”</figcaption></figure>
+    <figure><img src="covers/christmas.svg" alt="Christmas Sudoku cover"><figcaption>Christmas Sudoku — “Christmas Sudoku”</figcaption></figure>
   </div>
   <p style="text-align:center;">These are just 10 of the 60 styles inside the tool — including Puzzle Collection, Bold Primary Play and 48 more.</p>
 
